@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 80" role="img" aria-labelledby="title desc">
+  <title id="title">Business Analytics in Practice</title>
+  <desc id="desc">A teal arch bridge with vertical supports and the letters BAiP beneath it.</desc>
+  <path d="M3 65H87" stroke="#8293a7" stroke-width="1.5"/>
+  <path d="M10 65Q45 -5 80 65" fill="none" stroke="#369c9b" stroke-width="2.5"/>
+  <path d="M20 65V47.8571" stroke="#369c9b" stroke-width="1.3"/>
+  <path d="M30 46V36.4286" stroke="#369c9b" stroke-width="1.3"/>
+  <path d="M40 46V30.7143" stroke="#369c9b" stroke-width="1.3"/>
+  <path d="M50 46V30.7143" stroke="#369c9b" stroke-width="1.3"/>
+  <path d="M60 46V36.4286" stroke="#369c9b" stroke-width="1.3"/>
+  <path d="M70 65V47.8571" stroke="#369c9b" stroke-width="1.3"/>
+  <text x="45" y="60" fill="#369c9b" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="14">BAiP</text>
+</svg>
