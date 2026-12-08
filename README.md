@@ -1,11 +1,16 @@
-# Business Analytics in Practice
 
-Teaching resources, practical activities and portfolio examples for Business Analytics in Practice (BAiP).
+# Business Analytics in Practice (BAiP)
 
-## About this repository
+What sort of business analyst are you becoming?
 
-This repository supports the Business Analytics in Practice module and will develop alongside the course.
+This repository supports the Business Analytics in Practice
+module at Liverpool John Moores University.
 
-## Examples
+## [Visit the BAiP learning website](https://phillips-chris-tyf.github.io/BAiP/)
 
-[View worked examples](examples/)
+Explore the teaching cases, practical activities, tutorials,
+analytical toolkit and portfolio development resources.
+
+The resources will develop throughout the module.
+
+Developed by Dr Christina J. Phillips.
