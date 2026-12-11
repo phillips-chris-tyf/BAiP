@@ -1,0 +1,114 @@
+# Getting started with DB Browser for SQLite
+
+BAiP @ LJMU 2026/27
+
+This short guide will help you set up your database and import your data before working through the SQL examples. The process will also be demonstrated in the Week 2 online session.
+
+## 1. Accessing DB Browser for SQLite
+
+**[Instructions for accessing DB Browser on LJMU teaching laboratory computers to be added.]**
+
+If you are using an LJMU-managed laptop, DB Browser for SQLite may be available through the Company Portal.
+
+## 2. Creating your database
+
+- Open DB Browser for SQLite.
+- Maximise the window. Some of the controls are difficult to see when working in a smaller window.
+- Select **New Database**.
+- Navigate to a suitable folder in your university OneDrive and give your database a meaningful name, such as `BAiP_jobs.db`.
+
+**Important:** The software may initially suggest saving your database in a program folder. You are unlikely to have permission to write to this location on an LJMU computer.
+
+When you create your database, an **Edit Table Definition** window may open automatically. Select **Cancel**, as we will be creating our first tables by importing existing data.
+
+## 3. Preparing your data for import
+
+The data you prepared in Excel during Week 1 should be saved in CSV format.
+
+Before saving:
+
+- Check your column names.
+- Check the order of the columns across the files you intend to append.
+- Check your date formats.
+- Make sure you retain a copy of your original data.
+
+Remember that CSV files do not preserve Excel data types and formatting.
+
+## 4. Importing your first table
+
+In DB Browser, select:
+
+**File → Import → Table from CSV file**
+
+- Navigate to your first CSV file.
+- Check the data in the preview window.
+- Select **First row contains column names**.
+- DB Browser will suggest a table name based on your filename. You can retain this or change it.
+
+The worked SQL examples use the table name `arbeitnow_page1`.
+
+If you choose a different name, you will need to adapt the SQL examples accordingly.
+
+Complete the import and select **Write Changes**.
+
+## 5. Checking your imported data
+
+There are three tabs that you will use regularly:
+
+| Tab | Purpose |
+|---|---|
+| Database Structure | View your tables, column names and data types. |
+| Browse Data | View and edit the records in your tables. |
+| Execute SQL | Write and run SQL statements. |
+
+Use **Browse Data** to check that your data have imported correctly.
+
+You may notice that:
+
+- Some fields have different data types from those in Excel.
+- Dates may be stored as text.
+- Missing values may appear as grey NULL entries.
+
+Consider whether any of these differences will affect your intended analysis.
+
+## 6. Importing additional data
+
+Repeat the CSV import process for your additional files.
+
+The worked SQL examples use `arbeitnow_page2` for the second table.
+
+Check that the tables have compatible column structures before attempting to append them.
+
+## 7. Working with SQL
+
+Select the **Execute SQL** tab.
+
+You are now ready to work through the accompanying tutorial, **Exploring job adverts using SQLite**.
+
+- Copy one block of SQL at a time into the SQL editor.
+- Highlight the statement or block you want to execute.
+- Select the play button to run it.
+- Inspect the results before continuing.
+
+Pay attention to the table and column names used in the examples. You may need to change these to match your own database.
+
+## 8. Saving your work
+
+Select **Write Changes** to save changes made to your database.
+
+Your database and SQL code are saved separately:
+
+- The `.db` file contains your database structure and data.
+- The `.sql` file contains your SQL statements and comments.
+
+Use the save SQL file option in the Execute SQL window to retain your code.
+
+Keep both files for subsequent portfolio development. Close your database when you finish working and allow OneDrive to synchronise your files.
+
+## When you encounter problems
+
+Read the error messages carefully. Check your table names, column names, spelling and punctuation.
+
+Use the worked examples, DataCamp, documentation, AI tools and your fellow students to help you resolve problems.
+
+Remember to check that your solution produces the result you intended.
