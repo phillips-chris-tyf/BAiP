@@ -1,114 +1,245 @@
-# Getting started with DB Browser for SQLite
+<!doctype html>
+<html lang="en-GB">
 
-BAiP @ LJMU 2026/27
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Getting started with DB Browser for SQLite | BAiP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
 
-This short guide will help you set up your database and import your data before working through the SQL examples. The process will also be demonstrated in the Week 2 online session.
+<body>
 
-## 1. Accessing DB Browser for SQLite
+    <a class="skip" href="#main">Skip to content</a>
 
-**[Instructions for accessing DB Browser on LJMU teaching laboratory computers to be added.]**
+    <!-- HEADER AND MAIN NAVIGATION -->
 
-If you are using an LJMU-managed laptop, DB Browser for SQLite may be available through the Company Portal.
+    <header class="top">
+        <div class="wrap nav">
+            <a class="brand" href="index.html">
+                BAiP <span>Business Analytics in Practice</span>
+            </a>
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="toolkit.html">Toolkit</a>
+                <a href="portfolio.html">Portfolio</a>
+            </nav>
+        </div>
+    </header>
 
-## 2. Creating your database
+    <main id="main" class="wrap">
 
-- Open DB Browser for SQLite.
-- Maximise the window. Some of the controls are difficult to see when working in a smaller window.
-- Select **New Database**.
-- Navigate to a suitable folder in your university OneDrive and give your database a meaningful name, such as `BAiP_jobs.db`.
+        <p class="breadcrumb">
+            <a href="index.html">Home</a> /
+            <a href="toolkit.html">Toolkit</a> /
+            Getting started with DB Browser for SQLite
+        </p>
 
-**Important:** The software may initially suggest saving your database in a program folder. You are unlikely to have permission to write to this location on an LJMU computer.
+        <!-- GUIDE TITLE -->
 
-When you create your database, an **Edit Table Definition** window may open automatically. Select **Cancel**, as we will be creating our first tables by importing existing data.
+        <section class="case-hero descriptive">
+            <div>
+                <p class="eyebrow">The analyst’s toolkit · Software and technical tools</p>
+                <h1>Getting started with DB Browser for SQLite</h1>
+                <p>BAiP @ LJMU 2026/27</p>
+            </div>
+        </section>
 
-## 3. Preparing your data for import
+        <!-- GUIDE CONTENT -->
 
-The data you prepared in Excel during Week 1 should be saved in CSV format.
+        <article class="content-panel"
+                 style="max-width: 800px; margin: 2rem auto; line-height: 1.7;">
 
-Before saving:
+            <p>
+                This short guide will help you set up your database and import
+                your data before working through the SQL examples. The process
+                will also be demonstrated in the Week 2 online session.
+            </p>
 
-- Check your column names.
-- Check the order of the columns across the files you intend to append.
-- Check your date formats.
-- Make sure you retain a copy of your original data.
+            <!-- SECTION 1: ACCESSING THE SOFTWARE -->
 
-Remember that CSV files do not preserve Excel data types and formatting.
+            <h2>1. Accessing DB Browser for SQLite</h2>
 
-## 4. Importing your first table
+            <p><strong>[Instructions for accessing DB Browser on LJMU teaching laboratory computers to be added.]</strong></p>
 
-In DB Browser, select:
+            <p>
+                If you are using an LJMU-managed laptop, DB Browser for SQLite
+                may be available through the Company Portal.
+            </p>
 
-**File → Import → Table from CSV file**
+            <!-- SECTION 2: CREATING THE DATABASE -->
 
-- Navigate to your first CSV file.
-- Check the data in the preview window.
-- Select **First row contains column names**.
-- DB Browser will suggest a table name based on your filename. You can retain this or change it.
+            <h2>2. Creating your database</h2>
 
-The worked SQL examples use the table name `arbeitnow_page1`.
+            <ul>
+                <li>Open DB Browser for SQLite.</li>
+                <li>Maximise the window. Some of the controls are difficult to see when working in a smaller window.</li>
+                <li>Select <strong>New Database</strong>.</li>
+                <li>Navigate to a suitable folder in your university OneDrive and give your database a meaningful name, such as <code>BAiP_jobs.db</code>.</li>
+            </ul>
 
-If you choose a different name, you will need to adapt the SQL examples accordingly.
+            <p>
+                <strong>Important:</strong> The software may initially suggest saving
+                your database in a program folder. You are unlikely to have
+                permission to write to this location on an LJMU computer.
+            </p>
 
-Complete the import and select **Write Changes**.
+            <p>
+                When you create your database, an <strong>Edit Table Definition</strong>
+                window may open automatically. Select <strong>Cancel</strong>, as we
+                will be creating our first tables by importing existing data.
+            </p>
 
-## 5. Checking your imported data
+            <!-- SECTION 3: PREPARING THE DATA -->
 
-There are three tabs that you will use regularly:
+            <h2>3. Preparing your data for import</h2>
 
-| Tab | Purpose |
-|---|---|
-| Database Structure | View your tables, column names and data types. |
-| Browse Data | View and edit the records in your tables. |
-| Execute SQL | Write and run SQL statements. |
+            <p>The data you prepared in Excel during Week 1 should be saved in CSV format.</p>
 
-Use **Browse Data** to check that your data have imported correctly.
+            <p>Before saving:</p>
 
-You may notice that:
+            <ul>
+                <li>Check your column names.</li>
+                <li>Check the order of the columns across the files you intend to append.</li>
+                <li>Check your date formats.</li>
+                <li>Make sure you retain a copy of your original data.</li>
+            </ul>
 
-- Some fields have different data types from those in Excel.
-- Dates may be stored as text.
-- Missing values may appear as grey NULL entries.
+            <p>Remember that CSV files do not preserve Excel data types and formatting.</p>
 
-Consider whether any of these differences will affect your intended analysis.
+            <!-- SECTION 4: IMPORTING THE FIRST TABLE -->
 
-## 6. Importing additional data
+            <h2>4. Importing your first table</h2>
 
-Repeat the CSV import process for your additional files.
+            <p>In DB Browser, select:</p>
 
-The worked SQL examples use `arbeitnow_page2` for the second table.
+            <p><strong>File → Import → Table from CSV file</strong></p>
 
-Check that the tables have compatible column structures before attempting to append them.
+            <ul>
+                <li>Navigate to your first CSV file.</li>
+                <li>Check the data in the preview window.</li>
+                <li>Select <strong>First row contains column names</strong>.</li>
+                <li>DB Browser will suggest a table name based on your filename. You can retain this or change it.</li>
+            </ul>
 
-## 7. Working with SQL
+            <p>The worked SQL examples use the table name <code>arbeitnow_page1</code>.</p>
 
-Select the **Execute SQL** tab.
+            <p>If you choose a different name, you will need to adapt the SQL examples accordingly.</p>
 
-You are now ready to work through the accompanying tutorial, **Exploring job adverts using SQLite**.
+            <p>Complete the import and select <strong>Write Changes</strong>.</p>
 
-- Copy one block of SQL at a time into the SQL editor.
-- Highlight the statement or block you want to execute.
-- Select the play button to run it.
-- Inspect the results before continuing.
+            <!-- SECTION 5: CHECKING THE DATA -->
 
-Pay attention to the table and column names used in the examples. You may need to change these to match your own database.
+            <h2>5. Checking your imported data</h2>
 
-## 8. Saving your work
+            <p>There are three tabs that you will use regularly:</p>
 
-Select **Write Changes** to save changes made to your database.
+            <table style="width: 100%; border-collapse: collapse; text-align: left;">
+                <thead>
+                    <tr>
+                        <th scope="col" style="padding: 0.5rem; border-bottom: 1px solid currentColor;">Tab</th>
+                        <th scope="col" style="padding: 0.5rem; border-bottom: 1px solid currentColor;">Purpose</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row" style="padding: 0.5rem;">Database Structure</th>
+                        <td style="padding: 0.5rem;">View your tables, column names and data types.</td>
+                    </tr>
+                    <tr>
+                        <th scope="row" style="padding: 0.5rem;">Browse Data</th>
+                        <td style="padding: 0.5rem;">View and edit the records in your tables.</td>
+                    </tr>
+                    <tr>
+                        <th scope="row" style="padding: 0.5rem;">Execute SQL</th>
+                        <td style="padding: 0.5rem;">Write and run SQL statements.</td>
+                    </tr>
+                </tbody>
+            </table>
 
-Your database and SQL code are saved separately:
+            <p>Use <strong>Browse Data</strong> to check that your data have imported correctly.</p>
 
-- The `.db` file contains your database structure and data.
-- The `.sql` file contains your SQL statements and comments.
+            <p>You may notice that:</p>
 
-Use the save SQL file option in the Execute SQL window to retain your code.
+            <ul>
+                <li>Some fields have different data types from those in Excel.</li>
+                <li>Dates may be stored as text.</li>
+                <li>Missing values may appear as grey NULL entries.</li>
+            </ul>
 
-Keep both files for subsequent portfolio development. Close your database when you finish working and allow OneDrive to synchronise your files.
+            <p>Consider whether any of these differences will affect your intended analysis.</p>
 
-## When you encounter problems
+            <!-- SECTION 6: IMPORTING ADDITIONAL DATA -->
 
-Read the error messages carefully. Check your table names, column names, spelling and punctuation.
+            <h2>6. Importing additional data</h2>
 
-Use the worked examples, DataCamp, documentation, AI tools and your fellow students to help you resolve problems.
+            <p>Repeat the CSV import process for your additional files.</p>
 
-Remember to check that your solution produces the result you intended.
+            <p>The worked SQL examples use <code>arbeitnow_page2</code> for the second table.</p>
+
+            <p>Check that the tables have compatible column structures before attempting to append them.</p>
+
+            <!-- SECTION 7: WORKING WITH SQL -->
+
+            <h2>7. Working with SQL</h2>
+
+            <p>Select the <strong>Execute SQL</strong> tab.</p>
+
+            <p>
+                You are now ready to work through the accompanying tutorial,
+                <strong><a href="tutorials/SQLiteTut.pdf" target="_blank" rel="noopener">Exploring job adverts using SQLite (PDF)</a></strong>.
+            </p>
+
+            <ul>
+                <li>Copy one block of SQL at a time into the SQL editor.</li>
+                <li>Highlight the statement or block you want to execute.</li>
+                <li>Select the play button to run it.</li>
+                <li>Inspect the results before continuing.</li>
+            </ul>
+
+            <p>Pay attention to the table and column names used in the examples. You may need to change these to match your own database.</p>
+
+            <!-- SECTION 8: SAVING WORK -->
+
+            <h2>8. Saving your work</h2>
+
+            <p>Select <strong>Write Changes</strong> to save changes made to your database.</p>
+
+            <p>Your database and SQL code are saved separately:</p>
+
+            <ul>
+                <li>The <code>.db</code> file contains your database structure and data.</li>
+                <li>The <code>.sql</code> file contains your SQL statements and comments.</li>
+            </ul>
+
+            <p>Use the save SQL file option in the Execute SQL window to retain your code.</p>
+
+            <p>Keep both files for subsequent portfolio development. Close your database when you finish working and allow OneDrive to synchronise your files.</p>
+
+            <!-- TROUBLESHOOTING -->
+
+            <h2>When you encounter problems</h2>
+
+            <p>Read the error messages carefully. Check your table names, column names, spelling and punctuation.</p>
+
+            <p>Use the worked examples, DataCamp, documentation, AI tools and your fellow students to help you resolve problems.</p>
+
+            <p>Remember to check that your solution produces the result you intended.</p>
+
+        </article>
+
+        <p><a href="toolkit.html">← Back to the analyst’s toolkit</a></p>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer class="wrap footer">
+        Business Analytics in Practice ·
+        <a href="index.html">Module home</a> ·
+        <a href="https://github.com/phillips-chris-tyf/BAiP"
+           target="_blank" rel="noopener">GitHub repository</a>
+    </footer>
+
+</body>
+</html>
