@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en-GB">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Week 2: Getting started with SQLite | BAiP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <!-- HEADER AND MAIN NAVIGATION -->
+    <header class="top">
+        <div class="wrap nav">
+            <a class="brand" href="index.html">BAiP <span>Business Analytics in Practice</span></a>
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="toolkit.html">Toolkit</a>
+                <a href="portfolio.html">Portfolio</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main" class="wrap">
+        <p class="breadcrumb">
+            <a href="index.html">Home</a> /
+            <a href="case-1.html">Case 1</a> / Week 2 briefing
+        </p>
+
+        <!-- SESSION TITLE -->
+        <section class="case-hero descriptive">
+            <div>
+                <p class="eyebrow">Week 2 · Briefing and prerequisites</p>
+                <h1>Getting started with SQLite</h1>
+                <p>Live demonstration and preparation for the practical session</p>
+            </div>
+        </section>
+
+        <!-- SESSION CONTENT -->
+        <article class="content-panel">
+            <!-- WHAT WE WILL DO TODAY -->
+            <h2>What we will do today</h2>
+            <p>In this online session we will demonstrate how to create and explore a jobs database using DB Browser for SQLite. Follow the demonstration using your data from Week 1. If you cannot attend, use the guides below to work through the same activities.</p><ul>
+                <li>Create a database and import CSV files.</li>
+                <li>Check the database structure and imported records.</li>
+                <li>Run SQL queries, combine data and inspect the results.</li>
+                <li>Save your database and SQL code.</li>
+            </ul>
+            <!-- FOLLOW THE DEMONSTRATION -->
+            <h2>Follow the demonstration</h2>
+            <ul>
+                <li><a href="getting-started-with-sqlite.html">Getting started with DB Browser for SQLite</a></li>
+                <li><a href="tutorials/SQLiteTut.pdf" target="_blank" rel="noopener">Exploring job adverts using SQLite (PDF)</a></li>
+                <li><a href="https://www.datacamp.com/groups/shared_links/d48d867f395782bdcf3dc8331d8e6d977a11550c1175cb7ad6dd6facbfdd71ce" target="_blank" rel="noopener">Introduction to SQL on DataCamp</a> – continue with the SQL courses provided in your module.</li>
+                <li><a href="https://www.sqlite.org/docs.html" target="_blank" rel="noopener">SQLite documentation</a></li>
+                <li><a href="working-with-ai.html">Working with AI – you don’t take a jack to the gym!</a></li>
+            </ul><p>Start with the Getting Started guide, then work through the SQL examples in the accompanying PDF. Copy and paste one block at a time into Execute SQL, highlight the statement or block you want to run and inspect the results.</p>
+            <!-- THINKING IN SQL -->
+            <h2>Thinking in SQL</h2>
+            <p>SQL is declarative: we describe the result we want rather than specifying the sequence of operations to obtain it. In the self-join example, <code>FROM</code> and <code>JOIN</code> identify the tables and aliases, <code>ON</code> describes the matching conditions, and <code>SELECT</code> identifies the output fields. This is a logical interpretation, not necessarily the physical execution order.</p><p>As you reuse code, consider whether the results answer your question. For example, if you want titles containing either analyst or analytics, would using <code>AND</code> between the two search conditions give you the intended result?</p>
+            <!-- BEFORE THE PRACTICAL SESSION -->
+            <h2>Before the practical session</h2>
+            <ul>
+                <li>Retain your Week 1 CSV files and any database and SQL files you created.</li>
+                <li>Continue developing your SQL skills through DataCamp.</li>
+                <li>Revisit your job search requirements from the affinity mapping exercise.</li>
+                <li>Consider what analytical questions you would like to investigate.</li>
+            </ul><p><strong>What do I need this query to do, and how will I check that the result is correct?</strong></p>
+        </article>
+
+        <!-- SESSION NAVIGATION -->
+        <nav class="case-nav" aria-label="Session navigation">
+            <a href="case-1.html">← Back to Weeks 1–2</a>
+            <a href="week-02-practical.html">Week 2 practical →</a>
+        </nav>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="wrap footer">
+        Business Analytics in Practice ·
+        <a href="index.html">Module home</a> ·
+        <a href="https://github.com/phillips-chris-tyf/BAiP" target="_blank" rel="noopener">GitHub repository</a>
+    </footer>
+</body>
+
+</html>
