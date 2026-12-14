@@ -77,58 +77,141 @@
                 <li>Begin to consider issues of data quality, provenance, governance and suitability for blending.</li>
             </ul>
 
+            <!-- SESSION TIMETABLE -->
+            <h2>Setting the pace</h2>
+            <p>Approximate timings for the session (hours and minutes from the start).</p>
+            <div style="overflow-x: auto;">
+                <table style="width: 100%; border-collapse: collapse; text-align: left;">
+                    <thead>
+                        <tr>
+                            <th scope="col" style="padding: 0.5rem;">Time</th>
+                            <th scope="col" style="padding: 0.5rem;">Activity</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="padding: 0.5rem; white-space: nowrap; border-top: 1px solid #aaa;">00:00–00:25</td>
+                            <td style="padding: 0.5rem; border-top: 1px solid #aaa;">GitHub portfolio setup – paced, guided practical</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 0.5rem; white-space: nowrap; border-top: 1px solid #aaa;">00:25–00:40</td>
+                            <td style="padding: 0.5rem; border-top: 1px solid #aaa;">BA landscape: skills, roles, methods and tools</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 0.5rem; white-space: nowrap; border-top: 1px solid #aaa;">00:40–01:05</td>
+                            <td style="padding: 0.5rem; border-top: 1px solid #aaa;">Exploring the Kaggle LinkedIn/ONS jobs data</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 0.5rem; white-space: nowrap; border-top: 1px solid #aaa;">01:05–01:30</td>
+                            <td style="padding: 0.5rem; border-top: 1px solid #aaa;">Affinity mapping: structuring job requirements</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 0.5rem; white-space: nowrap; border-top: 1px solid #aaa;">01:30–01:40</td>
+                            <td style="padding: 0.5rem; border-top: 1px solid #aaa;">Break</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 0.5rem; white-space: nowrap; border-top: 1px solid #aaa;">01:40–01:55</td>
+                            <td style="padding: 0.5rem; border-top: 1px solid #aaa;">Translating requirements into data fields and agreeing common definitions</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 0.5rem; white-space: nowrap; border-top: 1px solid #aaa;">01:55–02:35</td>
+                            <td style="padding: 0.5rem; border-top: 1px solid #aaa;">Arbeitnow API, JSON and Power Query tutorial</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 0.5rem; white-space: nowrap; border-top: 1px solid #aaa;">02:35–02:50</td>
+                            <td style="padding: 0.5rem; border-top: 1px solid #aaa;">Reviewing the data: quality, provenance, governance and blendability</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
             <!-- ACTIVITIES AND RESOURCES -->
             <h2>Activities and resources</h2>
 
             <!-- Activity 1: GitHub portfolio -->
             <h3>1. Setting up your GitHub portfolio</h3>
-            <p>Create a space to document your analytical work as it develops
-                throughout the module.</p>
+            <p>Follow the GitHub tutorial to create your own repository.
+                Over the coming weeks, you will use this to showcase your analytical work.
+                Think about what you want your portfolio to communicate about you,
+                not simply which files you can upload.</p>
             <ul>
-                <li><a href="https://github.com/">GitHub</a></li>
+                <li><a href="tutorials/GHTutorial_v1.pdf" target="_blank" rel="noopener">GitHub portfolio tutorial (PDF)</a></li>
+                <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
                 <li><a href="portfolio.html">Your developing analytical identity</a></li>
-                <!-- Replace the pending paragraph with a link to your GitHub tutorial. -->
             </ul>
-            <p class="pending">GitHub portfolio tutorial to be added.</p>
 
-            <!-- Activity 2: Existing data -->
-            <h3>2. Exploring the Kaggle LinkedIn job advertisements</h3>
-            <p>Explore the dataset. What information is useful for understanding
-                business analytics roles? What limitations can you identify?</p>
-            <!-- Add links to the specific Kaggle dataset and activity instructions here. -->
-            <p class="pending">Dataset and activity instructions to be added.</p>
+            <!-- Activity 2: Business analytics landscape -->
+            <h3>2. Exploring the business analytics landscape</h3>
+            <p>Use the practical session slides to explore the range of skills,
+                roles, methods and tools associated with business analytics.
+                Consider what the different tools and skills listed in a job advert
+                might tell you about the nature of the work.</p>
 
-            <!-- Activity 3: Problem structuring -->
-            <h3>3. Structuring your job search requirements</h3>
-            <p>Work with others to identify and organise the information you
-                would need to explore the business analytics job market.</p>
-            <!-- Add the problem structuring activity link here. -->
-            <p class="pending">Activity instructions to be added.</p>
-
-            <!-- Activity 4: Data design -->
-            <h3>4. Designing our jobs dataset</h3>
-            <p>Translate your analytical requirements into potential data fields.
-                Consider what data you need and how it could be structured.</p>
-            <!-- Add the dataset design activity link here. -->
-            <p class="pending">Activity instructions to be added.</p>
-
-            <!-- Activity 5: API and JSON -->
-            <h3>5. Arbeitnow API and JSON tutorial</h3>
-            <p>Acquire current job data using an API and explore how JSON can
-                be transformed into tabular data.</p>
+            <!-- Activity 3: Existing data -->
+            <h3>3. Exploring unfamiliar data</h3>
             <ul>
-                <li><a href="https://www.arbeitnow.co.uk/blog/job-board-api">About the Arbeitnow Job Board API</a></li>
-                <li><a href="https://www.arbeitnow.co.uk/api/job-board-api">Explore live API data</a></li>
+                <li><a href="https://www.kaggle.com/dsv/9200871" target="_blank" rel="noopener">LinkedIn Job Postings (2023–2024) – Kaggle</a></li>
+                <li><a href="https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/datasets/skillscompetenciesandotherjobrequirementsfromonlinejobadvertsuk" target="_blank" rel="noopener">ONS – Skills, competencies and other job requirements</a></li>
             </ul>
-            <!-- Add your guided API and JSON tutorial link here. -->
-            <p class="pending">Guided tutorial to be added.</p>
+            <p>Spend some time exploring the data using sorting and filtering in Excel.</p>
+            <ul>
+                <li>What information is available and what is missing?</li>
+                <li>What can you discover about analytics roles?</li>
+                <li>What information is useful to you personally? What surprises you?</li>
+                <li>Where did the data come from, when were they collected and what geographical area do they cover?</li>
+                <li>Who or what might be underrepresented?</li>
+                <li>What conclusions can you reasonably draw, and what can you not establish?</li>
+            </ul>
+            <p>Source information is also recorded in the
+                <a href="https://github.com/phillips-chris-tyf/BAiP/tree/main/datasets" target="_blank" rel="noopener">datasets folder on GitHub</a>.</p>
 
-            <!-- Activity 6: Preparing data -->
-            <h3>6. Preparing data for Week 2</h3>
-            <p>Consider the quality, provenance, governance and suitability
-                for blending of the data you have acquired. Retain the data
-                and files you have created for the database and SQL activities.</p>
-            <!-- Add any additional data preparation instructions here. -->
+            <!-- Activity 4: Problem structuring -->
+            <h3>4. Structuring your job search requirements</h3>
+            <p>So far, we have started with available data. What if we start with our own requirements?</p>
+            <p>Working in groups, use affinity mapping to explore the question:
+                <strong>What makes a job advert relevant or attractive to us?</strong></p>
+            <ol>
+                <li><strong>Generate ideas:</strong> What would make you stop and read an advert?
+                    What would make you rule a role out or find it attractive?
+                    Write your ideas down freely without organising them yet.</li>
+                <li><strong>Group your ideas:</strong> Group related ideas, use your own categories
+                    and give each group a short heading.</li>
+                <li><strong>Prioritise:</strong> Decide which criteria are essential, desirable,
+                    or interesting but not important. Identify your top five criteria.</li>
+            </ol>
+
+            <!-- Activity 5: Data design -->
+            <h3>5. Designing our jobs dataset</h3>
+            <p>Translate your top criteria into data requirements. For each criterion, ask:</p>
+            <ul>
+                <li>Is this already available in the job advert data?</li>
+                <li>Could it be derived from another field?</li>
+                <li>Would we need to find it elsewhere?</li>
+                <li>Is it something that cannot easily be represented as structured data?</li>
+            </ul>
+            <p>What fields would we want in our jobs database?
+                Agree common definitions. This is the bridge from problem structuring to data design.</p>
+
+            <!-- Activity 6: API and JSON -->
+            <h3>6. Arbeitnow API, JSON and Power Query</h3>
+            <p>Follow the guided tutorial to acquire current job data and transform JSON into tabular data.</p>
+            <ul>
+                <li><a href="tutorials/Tutorial%20on%20using%20Arbeitnow%20API.pdf" target="_blank" rel="noopener">Tutorial on using the Arbeitnow API (PDF)</a></li>
+                <li><a href="https://www.arbeitnow.co.uk/blog/job-board-api" target="_blank" rel="noopener">About the Arbeitnow Job Board API</a></li>
+                <li><a href="https://www.arbeitnow.co.uk/api/job-board-api" target="_blank" rel="noopener">Explore live API data</a></li>
+            </ul>
+            <p>Consider how the data are structured, how to access additional records,
+                which fields are useful and how to turn these data into a format you can work with.</p>
+
+            <!-- Activity 7: Reviewing and preparing data -->
+            <h3>7. Reviewing the data and preparing for Week 2</h3>
+            <p>How do the sources differ? Do they cover the same populations?
+                Are their fields comparable? Would it make analytical sense to combine them?
+                What additional information might we need?</p>
+            <p><strong>Just because we can combine two datasets does not mean we should.</strong></p>
+            <p>Prepare and retain your acquired data, considering consistency of field names,
+                data types and formats, missing values, repeated records, provenance,
+                governance and appropriate use of data.</p>
 
             <!-- PREPARATION FOR WEEK 2 -->
             <h2>Before Week 2</h2>
@@ -155,7 +238,7 @@
     <footer class="wrap footer">
         Business Analytics in Practice ·
         <a href="index.html">Module home</a> ·
-        <a href="https://github.com/phillips-chris-tyf/BAiP">GitHub repository</a>
+        <a href="https://github.com/phillips-chris-tyf/BAiP" target="_blank" rel="noopener">GitHub repository</a>
     </footer>
 </body>
 
