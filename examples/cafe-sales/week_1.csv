@@ -1,0 +1,10 @@
+sale_id,day_of_week,product,sale_value
+1,Thursday,Coffee,3
+2,Thursday,Cake,4
+3,Friday,Coffee,3
+4,Friday,Sandwich,5
+5,Friday,Cake,4
+6,Saturday,Coffee,3
+7,Saturday,Sandwich,5
+8,Saturday,Cake,4
+9,Saturday,Sandwich,5
