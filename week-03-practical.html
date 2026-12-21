@@ -1,0 +1,577 @@
+<!doctype html>
+<html lang="en-GB">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Week 3 practical: Stories and visuals for decisions | BAiP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <a class="skip" href="#main">Skip to content</a>
+
+    <!-- HEADER AND MAIN NAVIGATION -->
+
+    <header class="top">
+        <div class="wrap nav">
+            <a class="brand" href="index.html">BAiP <span>Business Analytics in Practice</span></a>
+
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="toolkit.html">Toolkit</a>
+                <a href="portfolio.html">Portfolio</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main" class="wrap">
+
+        <p class="breadcrumb">
+            <a href="index.html">Home</a> /
+            <a href="case-2.html">Case 2</a> / Week 3 practical
+        </p>
+
+        <!-- SESSION TITLE -->
+
+        <section class="case-hero descriptive">
+            <div>
+                <p class="eyebrow">Week 3 · Practical activities</p>
+                <h1>Stories and visuals for decisions</h1>
+                <p>Exploring Power BI, Tableau and segmentation</p>
+            </div>
+        </section>
+
+        <article class="content-panel">
+
+            <p>
+                In this session you will work with the same data and analytical
+                requirements in two different software environments. You will
+                explore how the shape of the data, the design of visualisations
+                and the calculations behind them influence what we can discover
+                and communicate.
+            </p>
+
+            <p>
+                Revisit the <a href="week-03-briefing.html">Week 3 briefing</a>
+                if you need a reminder of the context and preparatory activities.
+            </p>
+
+
+            <!-- SESSION TIMETABLE -->
+
+            <h2>Today's activities</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th scope="col">Activity</th>
+                        <th scope="col">Approximate duration</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Developing your GitHub portfolio</td><td>10 mins</td></tr>
+                    <tr><td>Analytical requirements and data blending</td><td>20 mins</td></tr>
+                    <tr><td>Exploring Power BI</td><td>60 mins</td></tr>
+                    <tr><td>Break</td><td>10 mins</td></tr>
+                    <tr><td>Exploring Tableau and clustering</td><td>60 mins</td></tr>
+                    <tr><td>Comparison, review and reflection</td><td>20 mins</td></tr>
+                </tbody>
+            </table>
+
+
+            <!-- LEARNING OUTCOMES -->
+
+            <h2>Learning outcomes</h2>
+
+            <p>By the end of this session, you should be able to:</p>
+
+            <ul>
+                <li>Develop and maintain an online portfolio of analytical work.</li>
+                <li>Create interactive visualisations in Power BI and Tableau.</li>
+                <li>Combine data to meet analytical requirements.</li>
+                <li>Evaluate the implications of aggregation and filtering.</li>
+                <li>Apply and interpret an introductory clustering technique.</li>
+                <li>Compare analytical environments and justify your choice of tools.</li>
+            </ul>
+
+
+            <!-- ACTIVITY 1: GITHUB -->
+
+            <h2>1. Developing your professional portfolio</h2>
+
+            <p>Spend 10 minutes developing your GitHub presence.</p>
+
+            <ul>
+                <li>Review the progress you have made so far.</li>
+                <li>Add something new or improve an existing entry.</li>
+                <li>Consider how you communicate your analytical capabilities.</li>
+                <li>Commit your changes.</li>
+            </ul>
+
+            <p>
+                <strong>Your weekly target: one meaningful commit.</strong>
+                What would you like a potential employer to discover about you?
+            </p>
+
+            <p>
+                Be resourceful. Revisit the GitHub tutorial from
+                <a href="case-1.html">Weeks 1–2</a>, use online resources and
+                AI assistants to help you develop your skills. Experiment,
+                check your results and make sure you understand what you have done.
+                The <a href="working-with-ai.html">Working with AI</a> guide
+                may help you make productive use of AI.
+            </p>
+
+
+            <!-- ACTIVITY 2: REQUIREMENTS AND DATA BLENDING -->
+
+            <h2>2. Revisiting the client's requirements</h2>
+
+            <p>An international development organisation would like to:</p>
+
+            <ul>
+                <li>Explore levels of internet usage around the world.</li>
+                <li>Compare countries within selected continents.</li>
+                <li>Investigate changes over time.</li>
+                <li>Identify countries with similar patterns of development.</li>
+            </ul>
+
+            <p>
+                Explore the original
+                <a href="https://ourworldindata.org/grapher/share-of-individuals-using-the-internet"
+                   target="_blank" rel="noopener">Our World in Data dataset</a>.
+                Think about what can and cannot be displayed using the current data.
+                What difficulties might you encounter in meeting the client's requirements?
+            </p>
+
+            <h3>Combining data to meet our requirements</h3>
+
+            <p>
+                We have obtained an additional dataset containing country codes
+                and their corresponding continents. Use the supplied datasets
+                to explore how we can combine the information.
+            </p>
+
+            <!-- Add direct links to the supplied datasets and reference tutorials here
+                 when the Case 2 resources have been uploaded. -->
+
+            <table>
+                <thead>
+                    <tr>
+                        <th scope="col">Environment</th>
+                        <th scope="col">Method</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Excel</td><td>XLOOKUP</td></tr>
+                    <tr><td>SQL</td><td>LEFT JOIN</td></tr>
+                    <tr><td>Power Query</td><td>Merge queries</td></tr>
+                    <tr><td>Tableau</td><td>Relationships and joins</td></tr>
+                </tbody>
+            </table>
+
+            <ul>
+                <li>What is the common key?</li>
+                <li>What relationship exists between the datasets?</li>
+                <li>How can we check that the result is correct?</li>
+                <li>Where in the analytical process should we combine our data?</li>
+            </ul>
+
+            <p>
+                Consider how to handle records representing groups of countries
+                or regions rather than individual countries. Check the results of
+                combining the data before using them in a visualisation.
+            </p>
+
+            <p>
+                Some approaches will be demonstrated during the session.
+                Use the supporting resources and your knowledge from Case 1
+                to explore alternatives.
+            </p>
+
+
+            <!-- ACTIVITY 3: POWER BI -->
+
+            <h2>3. Exploring Power BI</h2>
+
+            <p>Using the datasets and supporting tutorials:</p>
+
+            <ol>
+                <li>Connect to and examine the data.</li>
+                <li>Combine the country and geographical reference data.</li>
+                <li>Create a map and comparative charts.</li>
+                <li>Explore filtering, slicers and interactions.</li>
+                <li>Investigate changes over time.</li>
+                <li>Develop an interactive report that meets the client's requirements.</li>
+                <li>Test your report with a colleague. Can they use it without your assistance?</li>
+            </ol>
+
+            <p>
+                Supporting learning:
+                <a href="https://www.datacamp.com/courses/introduction-to-power-bi"
+                   target="_blank" rel="noopener">DataCamp – Introduction to Power BI</a>.
+                Use your module access to the course.
+            </p>
+
+            <h3>What are we actually measuring?</h3>
+
+            <p>
+                Suppose we want to calculate the percentage of people using the
+                internet across two countries.
+            </p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th scope="col">Country</th>
+                        <th scope="col">Population</th>
+                        <th scope="col">Internet usage</th>
+                        <th scope="col">Internet users</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>A</td><td>1 million</td><td>90%</td><td>900,000</td></tr>
+                    <tr><td>B</td><td>9 million</td><td>10%</td><td>900,000</td></tr>
+                </tbody>
+            </table>
+
+            <p><strong>Mean of the country percentages</strong></p>
+            <p>(90% + 10%) ÷ 2 = 50%</p>
+
+            <p><strong>Percentage of the combined population</strong></p>
+            <p>1,800,000 ÷ 10,000,000 = 18%</p>
+
+            <p><strong>Which calculation answers our client's question?</strong></p>
+
+            <p>
+                Investigate the aggregation being performed in your report.
+                What happens when you change the selected year or choose more
+                than one year? Can you explain what the resulting values mean?
+            </p>
+
+
+            <!-- ACTIVITY 4: TABLEAU -->
+
+            <h2>4. Exploring Tableau</h2>
+
+            <p>Using the same analytical requirements and datasets:</p>
+
+            <ol>
+                <li>Connect to the data.</li>
+                <li>Establish relationships between the tables.</li>
+                <li>Create comparable visualisations.</li>
+                <li>Explore dimensions, measures and aggregation.</li>
+                <li>Introduce filters and interactions.</li>
+                <li>Develop an interactive dashboard.</li>
+            </ol>
+
+            <p>
+                Consider how your experience differs from developing a report in
+                Power BI. What opportunities does this environment offer for
+                further analysis?
+            </p>
+
+            <p>
+                Supporting learning:
+                <a href="https://www.datacamp.com/courses/introduction-to-tableau"
+                   target="_blank" rel="noopener">DataCamp – Introduction to Tableau</a>.
+                Use your module access to the course.
+            </p>
+
+
+            <!-- SEGMENTATION AND CLUSTERING -->
+
+            <h2>Exploring segmentation</h2>
+
+            <p><strong>A further request from our client:</strong></p>
+
+            <blockquote>
+                <p>
+                    We would like to identify countries with similar patterns
+                    of internet adoption so that we can investigate their
+                    experiences and inform future initiatives.
+                </p>
+            </blockquote>
+
+            <p>We could segment countries according to:</p>
+
+            <ul>
+                <li>Geographical location.</li>
+                <li>Economic classifications.</li>
+                <li>Levels of internet adoption.</li>
+                <li>Changes in internet adoption.</li>
+                <li>Similarities across several characteristics.</li>
+            </ul>
+
+            <p>How might we identify groups within the data itself?</p>
+
+            <h3>Segmentation and clustering</h3>
+
+            <p>
+                Segmentation helps us describe a population and identify groups
+                with shared characteristics. In business these groups may help
+                us target services, tailor products or personalise communication.
+            </p>
+
+            <dl>
+                <dt><strong>Business-defined segments</strong></dt>
+                <dd>Rules and thresholds chosen in advance, for example,
+                    defining high-value customers as those spending above £1,000.</dd>
+                <dt><strong>Algorithmically discovered clusters</strong></dt>
+                <dd>Groups based on similarities in selected variables, such as
+                    spend, purchase frequency and tenure.</dd>
+            </dl>
+
+            <p>Both require interpretation and business judgement.</p>
+
+            <h3>Preparing data for clustering</h3>
+
+            <p>
+                Select variables relevant to the question, check for missing values
+                and outliers, and consider the scales of the variables.
+            </p>
+
+            <table>
+                <caption>Illustrative customer transaction data</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Customer</th>
+                        <th scope="col">Annual spend (£)</th>
+                        <th scope="col">Purchases / year</th>
+                        <th scope="col">Tenure (years)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>A</td><td>450</td><td>3</td><td>1</td></tr>
+                    <tr><td>B</td><td>1,200</td><td>10</td><td>4</td></tr>
+                    <tr><td>C</td><td>3,400</td><td>18</td><td>7</td></tr>
+                    <tr><td>D</td><td>650</td><td>5</td><td>2</td></tr>
+                    <tr><td>E</td><td>2,800</td><td>15</td><td>6</td></tr>
+                </tbody>
+            </table>
+
+            <h3>Measuring similarity: Euclidean distance</h3>
+
+            <p>
+                Using just annual spend and purchase frequency, we can calculate
+                the distance between two customers:
+            </p>
+
+            <p>d = √[(x₂ − x₁)² + (y₂ − y₁)²]</p>
+            <p>A–B = √[(1200 − 450)² + (10 − 3)²] ≈ 750.03</p>
+            <p>A–D = √[(650 − 450)² + (5 − 3)²] ≈ 200.01</p>
+
+            <p>
+                Spend dominates the distance on the original scales.
+                Does this reflect the importance we attach to the two variables?
+            </p>
+
+            <h3>Scaling data before K-means</h3>
+
+            <table>
+                <caption>Illustration of min-max scaling with three customers</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Customer</th>
+                        <th scope="col">Spend (£)</th>
+                        <th scope="col">Purchases</th>
+                        <th scope="col">Scaled (spend, purchases)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>A</td><td>100</td><td>2</td><td>(0.000, 0.0)</td></tr>
+                    <tr><td>B</td><td>900</td><td>2</td><td>(1.000, 0.0)</td></tr>
+                    <tr><td>C</td><td>200</td><td>12</td><td>(0.125, 1.0)</td></tr>
+                </tbody>
+            </table>
+
+            <p>Min-max scaling = (value − minimum) ÷ (maximum − minimum).</p>
+
+            <ul>
+                <li>Before scaling: distance from A to B = 800; to C ≈ 100.5.</li>
+                <li>After scaling: distance from A to B = 1.00; to C ≈ 1.01.</li>
+            </ul>
+
+            <p>
+                The nearest neighbour changes from C to B. This is an illustration
+                of distance, not a full K-means run. Other scaling options
+                include z-score standardisation and robust scaling.
+            </p>
+
+            <h3>How hierarchical clustering works</h3>
+
+            <p>In agglomerative hierarchical clustering:</p>
+
+            <ol>
+                <li>Treat each observation as a separate cluster.</li>
+                <li>Calculate distances between observations.</li>
+                <li>Merge the two closest clusters.</li>
+                <li>Recalculate distances using a chosen linkage method.</li>
+                <li>Repeat until all observations belong to one cluster.</li>
+                <li>Visualise the hierarchy using a dendrogram.</li>
+                <li>Select a cut-off point to determine the number of clusters.</li>
+            </ol>
+
+            <p>
+                Unlike K-means, the number of clusters need not be specified in
+                advance. Hierarchical clustering can help inform the choice of
+                K for a subsequent K-means analysis.
+            </p>
+
+            <h3>How K-means works</h3>
+
+            <ol>
+                <li>Choose K and initialise the cluster centroids.</li>
+                <li>Assign each observation to its nearest centroid.</li>
+                <li>Recalculate the centroid of each cluster.</li>
+                <li>Repeat until assignments or centroids stabilise, or a stopping criterion is reached.</li>
+            </ol>
+
+            <p>
+                The choice of variables, scaling, starting positions, outliers
+                and the value of K can all influence the result.
+            </p>
+
+            <h3>Other clustering techniques</h3>
+
+            <ul>
+                <li><strong>K-means:</strong> centroid-based; compact groups.</li>
+                <li><strong>Hierarchical:</strong> nested groups; dendrogram.</li>
+                <li><strong>DBSCAN / HDBSCAN:</strong> density-based; noise and irregular shapes.</li>
+                <li><strong>Gaussian mixture models:</strong> probabilistic membership.</li>
+            </ul>
+
+            <p>Different methods can produce different partitions of the same data.</p>
+
+            <h3>Clustering and classification</h3>
+
+            <p>
+                Clustering is an unsupervised learning technique used to identify
+                groups without known labels. Classification is supervised learning,
+                using labelled examples to predict known categories.
+                Discovered cluster labels can be used to train a classifier
+                for new observations.
+            </p>
+
+
+            <!-- TABLEAU CLUSTERING EXERCISE -->
+
+            <h2>Discovering groups in the data</h2>
+
+            <p><strong>Tableau clustering activity – 20 minutes (within the Tableau session).</strong></p>
+
+            <p>Create a scatterplot showing:</p>
+
+            <ul>
+                <li><strong>X-axis:</strong> Internet usage in 2014.</li>
+                <li><strong>Y-axis:</strong> Internet usage in 2024.</li>
+                <li><strong>Level of detail:</strong> Country.</li>
+            </ul>
+
+            <p>
+                Check that each mark represents one country and that the two
+                measures correspond to the correct years.
+            </p>
+
+            <ol>
+                <li>Examine the distribution of observations.</li>
+                <li>Colour the observations by continent.</li>
+                <li>Apply K-means clustering with three clusters.</li>
+                <li>Repeat with four clusters.</li>
+                <li>Identify and describe the resulting segments.</li>
+            </ol>
+
+            <h3>What story do the clusters tell?</h3>
+
+            <ul>
+                <li>How would you describe the resulting segments?</li>
+                <li>How does changing the number of clusters influence your interpretation?</li>
+                <li>What information might be lost through segmentation?</li>
+                <li>Do you think the colour will affect perception?</li>
+                <li>Do the algorithmically derived segments make sense?</li>
+                <li>Are these clusters inherent in the data, or are they a consequence of our analytical choices?</li>
+            </ul>
+
+            <p><strong>Which segmentation would be most useful to our client?</strong></p>
+
+            <h3>Similar starting points. Similar outcomes. Similar journeys?</h3>
+
+            <p>
+                Ghana and Indonesia were allocated to the same cluster in all
+                four of our exploratory clustering analyses. Explore their
+                internet adoption over time.
+            </p>
+
+            <ul>
+                <li>What similarities and differences can you identify?</li>
+                <li>What hypotheses might you develop?</li>
+                <li>What additional information would you require?</li>
+                <li>How confident would you be in communicating a story based on this evidence?</li>
+            </ul>
+
+
+            <!-- ACTIVITY 5: REVIEW AND PORTFOLIO -->
+
+            <h2>5. Comparison, review and reflection</h2>
+
+            <p>As you compare Power BI and Tableau, consider:</p>
+
+            <ul>
+                <li>How easy is it to get started?</li>
+                <li>How easy is it to understand the calculations being performed?</li>
+                <li>How much control do you have over the visualisation?</li>
+                <li>How easy is it to combine data?</li>
+                <li>How easy would the resulting product be for someone else to use?</li>
+                <li>What would influence an organisation's choice of software?</li>
+            </ul>
+
+            <p>
+                Which software would you recommend to the client and why?
+                Where would you choose to combine the data?
+                What did you discover when someone else used your visualisation?
+                How useful was segmentation in developing your understanding?
+            </p>
+
+            <h3>Developing your portfolio</h3>
+
+            <p>
+                Retain examples of your visualisations, analytical findings and
+                design decisions. Record your reflections on the two software
+                environments and consider how AI or other resources supported
+                your learning.
+            </p>
+
+            <p>
+                Select evidence of your own analytical work that might help you
+                develop your <a href="portfolio.html">portfolio and presentation</a>.
+            </p>
+
+            <p><strong>What sort of business analyst am I becoming?</strong></p>
+
+        </article>
+
+
+        <!-- SESSION NAVIGATION -->
+
+        <nav class="case-nav" aria-label="Session navigation">
+            <a href="week-03-briefing.html">← Week 3 briefing</a>
+            <a href="case-2.html">Back to Weeks 3–4</a>
+        </nav>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="wrap footer">
+        Business Analytics in Practice ·
+        <a href="index.html">Module home</a> ·
+        <a href="https://github.com/phillips-chris-tyf/BAiP"
+           target="_blank" rel="noopener">GitHub repository</a>
+    </footer>
+
+</body>
+
+</html>
